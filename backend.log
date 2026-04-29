@@ -1,0 +1,25 @@
+
+╔════════════════════════════════════════╗
+║  🍎 Food Loop Backend Mock (Dev)      ║
+║  Escuchando en http://0.0.0.0:4000     ║
+╚════════════════════════════════════════╝
+
+📝 Usuarios de prueba:
+  🛒 Consumidor: consumer@example.com (cualquier contraseña)
+  🌾 Productor: producer@example.com
+  🚴 Repartidor: driver@example.com
+  👑 Admin: admin@example.com
+
+🛠️  Endpoints disponibles:
+  GET    /v1/products
+  GET    /v1/cart
+  POST   /v1/cart/items
+  DELETE /v1/cart/items/:productId
+  PATCH  /v1/cart/items/:productId
+  POST   /v1/orders
+  GET    /v1/orders
+  GET    /v1/orders/:orderId
+  GET    /v1/profile
+  PATCH  /v1/profile
+  POST   /v1/profile/change-password
+  

@@ -1,0 +1,1 @@
+const e=r=>{const t=Number(r)||0;return new Intl.NumberFormat("es-MX",{style:"currency",currency:"MXN",minimumFractionDigits:2,maximumFractionDigits:2}).format(t)},n=r=>new Date(r).toLocaleDateString("es-MX",{year:"numeric",month:"short",day:"numeric"});export{n as a,e as f};

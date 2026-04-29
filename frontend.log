@@ -1,0 +1,18 @@
+
+> foodloop-pwa@1.0.0 dev
+> vite --host
+
+
+  VITE v5.4.21  ready in 176 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: http://10.33.25.56:3000/
+6:04:12 PM [vite] page reload index.html
+6:09:59 PM [vite] vite.config.js changed, restarting server...
+6:09:59 PM [vite] server restarted.
+6:41:02 PM [vite] vite.config.js changed, restarting server...
+6:41:02 PM [vite] server restarted.
+6:41:54 PM [vite] page reload public/index.html
+6:42:33 PM [vite] page reload index.html
+6:52:51 PM [vite] vite.config.js changed, restarting server...
+6:52:51 PM [vite] server restarted.
